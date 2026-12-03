@@ -1,0 +1,17 @@
+{
+  "name": "RaportKu — Pengelola Nilai & Raport Siswa",
+  "short_name": "RaportKu",
+  "description": "Aplikasi pengelola nilai, TP Kurikulum Merdeka, kokurikuler, leger, dan cetak raport offline-first.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080D1A",
+  "theme_color": "#1E3A8A",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
